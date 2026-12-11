@@ -1,0 +1,16 @@
+/* The slot requires a static heading. The plugin supplies an interactive one. */
+[id="plugin-homepage:recent-threads:recent-chats"]:has(.recent-threads-slot) > h2,
+[id="plugin-homepage:recent-threads:recent-chats"]:has(.recent-threads-slot:empty) {
+  display: none;
+}
+
+.recent-threads-compact {
+  background: var(--background);
+  padding: 0 1rem max(0.75rem, env(safe-area-inset-bottom));
+}
+
+.recent-threads-compact .recent-threads-panel {
+  max-height: min(30dvh, 16rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}

@@ -1,0 +1,42 @@
+{
+  "name": "bb-plugin-recent-threads",
+  "version": "0.1.0",
+  "type": "module",
+  "keywords": [
+    "bb-plugin",
+    "archive",
+    "chat-history",
+    "projects"
+  ],
+  "engines": {
+    "bb": ">=0.52",
+    "bbPluginSdk": ">=0.6.255"
+  },
+  "bb": {
+    "name": "Recent Threads",
+    "description": "Open a project’s recent archived chats right below the New thread composer.",
+    "branding": {
+      "icon": "Archive"
+    },
+    "server": "./server.ts",
+    "app": "./app.tsx"
+  },
+  "devDependencies": {
+    "@get-bb/plugin-sdk": "0.6.255",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.3.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.3.1",
+    "typescript": "^5.7.0"
+  },
+  "private": true,
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "bbMarketplace": {
+    "category": "thread-management",
+    "screenshots": [
+      "./screenshots/recent-chats.jpg"
+    ]
+  }
+}
